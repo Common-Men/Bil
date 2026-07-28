@@ -280,7 +280,7 @@ class BillingModule {
         let serviceLines = bill.services.map(s => `• ${s.name}: ${s.qty} x ₹${s.rate} = ₹${s.total}`).join('\n');
         
         const messageText = 
-`*BLADE SERVICE INVOICE*
+`*"SHREE HARI" BLADE SERVICE INVOICE*
 ------------------------------
 *Customer:* ${customer ? customer.name : 'Customer'}
 *Bill No:* ${bill.id}
@@ -296,7 +296,7 @@ ${serviceLines}
 *Remaining Udhar Balance:* ₹${finalBal}
 
 Thank you for your business!
-_Blade Service Management_`;
+_Shree Hari Blade Service_`;
 
         const previewBox = document.getElementById('whatsappPreviewText');
         if (previewBox) previewBox.textContent = messageText;
