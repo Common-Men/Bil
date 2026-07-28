@@ -222,7 +222,7 @@ class LedgerModule {
         const notesText = payRecord.notes ? `\n*Notes:* ${payRecord.notes}` : '';
 
         const messageText = 
-`*BLADE SERVICE PAYMENT RECEIPT*
+`*"SHREE HARI" BLADE SERVICE PAYMENT RECEIPT*
 ------------------------------
 *Customer:* ${customer ? customer.name : 'Customer'}
 *Receipt No:* ${payRecord.id}
@@ -238,7 +238,7 @@ class LedgerModule {
 *Remaining Udhar Balance:* ₹${newBal}
 
 Thank you for your payment!
-_Blade Service Management_`;
+_Shree Hari Blade Service_`;
 
         const previewBox = document.getElementById('whatsappPreviewText');
         if (previewBox) previewBox.textContent = messageText;
